@@ -40,3 +40,6 @@ __pycache__/
 
 backend/media/
 prompt.txt
+
+# TypeScript build cache
+*.tsbuildinfo
